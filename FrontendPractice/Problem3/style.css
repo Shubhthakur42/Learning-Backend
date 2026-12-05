@@ -1,0 +1,16 @@
+body{
+  font-family: Arial;
+}
+
+#searchInput{
+  padding:8px;
+  width:200px;
+  margin-bottom:20px;
+}
+
+.card{
+  border:1px solid black;
+  padding:10px;
+  margin:10px;
+  width:200px;
+}

@@ -1,0 +1,12 @@
+let arr=[1,2,3,6,3,8,4];
+let res=arr[Symbol.iterator]();
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
+console.log(res.next());
